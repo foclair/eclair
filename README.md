@@ -2,15 +2,14 @@
 
 *Eclair* is a QGIS plugin, which uses the python module *cetk* to structure emission data and store emissions together with geographic information in a database.
 
-### Windows installation
+### Windows installation of QGIS + Eclair
 The OSGeo4W installer helps to install the PROJ, GDAL, and GEOS libraries required by ECLAIR. Therefore, even if you have QGIS installed already, to make sure Eclair works, follow the installation instructions below.
 
-#### OSGeo4W installation instructions
-First, download the  [OSGeo4W installer](https://trac.osgeo.org/osgeo4w/), and run it. Select Express Web-GIS Install and click next. In the "Choose a download Site" dialog, add the url https://download.osgeo.org/osgeo4w/v2/snapshots/20230428-030718/ as User URL, and select the last download site which was added to the upper list by entering this url. This will ensure that an older version of OSGeo4W is installed, which has a GDAL version that is compatible with the version of Django used by cetk. In the ‘Select Packages’ list, ensure that GDAL is selected. If any other packages are enabled by default, they are not required by ECLAIR and may be unchecked safely. After clicking next and accepting the license agreements, the packages will be automatically downloaded and installed, after which you may exit the installer.
-
-#### Install Eclair
-Eclair can either be installed from zip (easier for user not involved in development), or by creating a symbolic link as described in the section 'Development' below (only recommended for developers). To install from zip, open QGIS, go to Plugins > Manage and Install Plugins.. > Install from ZIP. If you get a 'Security warning', click Yes to continue.
-Now Eclair is installed, and a button with 'Eclair!' should have appeared in QGIS. Clicking this button should open a panel below the 'layers' panel, on the left of the user interface.
+1. Go to https://trac.osgeo.org/osgeo4w/ and download the "​OSGeo4W network installer" osgeo4w-setup.exe
+2. Select Express Install and Next
+3. Make sure GDAL+QGIS are selected
+4. Install
+5. Start QGIS and install Eclair from the plugin menu inside QGIS
 
 ### Using Eclair
 Eclair has several panels, each of which are described below.
